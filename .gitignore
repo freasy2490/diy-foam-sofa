@@ -1,0 +1,29 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
+
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
